@@ -12,8 +12,15 @@ IDTA AAS and Gaia-X DCH Convergence Toolbox Data Dictionary
 
 | 탭 | 내용 |
 |---|---|
+| Toolbox 구조(첫 화면) | 8개 모듈(M1~M8)의 관계도, 모듈을 누르면 모듈별 개념 관계도·개념·관련 규격 |
 | 개념사전 | 13개 개념 영역, 52개 개념(TC-01~52)의 정의와 관련 Toolbox 모듈·규격 |
 | 표준·기술 규격 | 11개 카테고리(A~K), 96건의 규격 번호·원제목·발행 기구·현행판·관련 개념 |
+
+## 바로가기 주소
+
+- 모듈 상세: `#/module/M1` ~ `#/module/M8`
+- 개념: `#/concept/TC-22` 형식
+- 규격 목록: `#/standards`
 
 ## 유의 사항
 
